@@ -5,8 +5,6 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2507.22224-b31b1b.svg)](https://arxiv.org/abs/2507.22224)
 
 
-**GRID** (Generative Recommendation with Semantic IDs) is a state-of-the-art framework for generative recommendation systems using semantic IDs, developed by a group of scientists and engineers from [Snap Research](https://research.snap.com/team/user-modeling-and-personalization.html). This project implements novel approaches for learning semantic IDs from text embedding and generating recommendations through transformer-based generative models.
-
 ## 🚀 Overview
 
 GRID facilitates generative recommendation three overarching steps:
@@ -26,7 +24,7 @@ GRID facilitates generative recommendation three overarching steps:
 
 ```bash
 # Clone the repository
-git clone https://github.com/snap-research/GRID.git
+git clone https://github.com/nbafan00000/Generative-Recommendation-with-Semantic-IDs.git
 cd GRID
 
 # Install dependencies
@@ -141,7 +139,7 @@ If you use GRID in your research, please cite:
 
 For questions and support:
 - Create an issue on GitHub
-- Contact the development team: Clark Mingxuan Ju (mju@snap.com), Liam Collins (lcollins2@snap.com), Bhuvesh Kumar (bhuvesh@snap.com) and Leonardo Neves (lneves@snap.com).
+- Contact the development team: Koon Min Chua (kchua@snap.com), Liam Collins (lcollins2@snap.com), Bhuvesh Kumar (bhuvesh@snap.com) and Leonardo Neves (lneves@snap.com).
 
 ## Bibliography 
 
